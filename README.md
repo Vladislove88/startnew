@@ -1,0 +1,2 @@
+# startnew
+kali start
